@@ -18,5 +18,5 @@ SPring boot app are stand alone
 
 
 # Install and set the desired Java version
-sdk install java 17.0.8-oracle
+sdk install java 17.0.8-oracle /n
 sdk use java 17.0.8-oracle
